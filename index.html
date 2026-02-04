@@ -18,12 +18,12 @@
       </nav>
       <header>
         <div class="row">
-          <div>
+          <div class="home__description">
             <h1>Best place to learn Frontend</h1>
             <p class="subheader">
               Go from absoulute beginner to pro with a simplified process
             </p>
-            <button>Start now</button>
+            <button class="home__description--button">Start now</button>
           </div>
           <figure>
             <img src="./assets/laptop.png" alt="Home page image" />
@@ -32,82 +32,80 @@
       </header>
     </section>
 
-
-
-
     <main>
       <section id="about">
         <h2>About</h2>
-        <div class="section__description">
-          <div class="section__description--wrapper">
-            <p class="section__description--para">
-              Lorem ipsum dolor sit, amet consectetur adipisicing elit. Ducimus
-              libero dolor voluptatem nam facere tenetur et temporibus tempora
-              dolorem sint, modi, maiores itaque voluptatum odit aperiam quis!
-              Totam, optio minus.
-            </p>
-            <p class="section__description--para">
-              Lorem ipsum dolor sit amet consectetur adipisicing elit. Est
-              temporibus maxime nulla quae debitis ipsa deleniti animi qui sunt
-              totam impedit optio quis perspiciatis illum, atque ratione,
-              voluptates vitae doloribus.
-            </p>
+        <div class="row">
+          <div class="section__description">
+            <div class="section__description--wrapper">
+              <p class="section__description--para">
+                Lorem ipsum dolor sit, amet consectetur adipisicing elit.
+                Ducimus libero dolor voluptatem nam facere tenetur et temporibus
+                tempora dolorem sint, modi, maiores itaque voluptatum odit
+                aperiam quis! Totam, optio minus.
+              </p>
+              <p class="section__description--para">
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Est
+                temporibus maxime nulla quae debitis ipsa deleniti animi qui
+                sunt totam impedit optio quis perspiciatis illum, atque ratione,
+                voluptates vitae doloribus.
+              </p>
+            </div>
+            <figure class="about__img--wrapper">
+              <img src="./assets/about.jpg" alt="" />
+            </figure>
           </div>
-          <figure class="about__img--wrapper">
-            <img src="./assets/about.jpg" alt="" />
-          </figure>
         </div>
       </section>
-
-
-
 
       <section id="discord">
         <h2>Discord</h2>
-        <figure>
-          <img src="./assets/discord.png" alt="Discord" />
-        </figure>
-        <div>
-          <p>
-            Lorem ipsum dolor sit amet, consectetur adipisicing elit. Dolorum
-            iusto voluptatum sint eaque, totam numquam recusandae quidem
-            repellendus, ratione tempore necessitatibus nobis distinctio ex
-            porro sed eligendi delectus officia. Quisquam?
-          </p>
-          <p>
-            Lorem ipsum dolor, sit amet consectetur adipisicing elit. Assumenda
-            dicta quisquam accusantium placeat harum blanditiis, molestias sed,
-            consequuntur dolor facilis eius, ad exercitationem incidunt. Quam
-            architecto quas maiores suscipit in!
-          </p>
+        <div class="row">
+          <div class="section__description">
+            <figure class="about__img--wrapper">
+              <img src="./assets/discord.png" alt="Discord" />
+            </figure>
+            <div class="section__description--wrapper">
+              <p class="section__description--para">
+                Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+                Dolorum iusto voluptatum sint eaque, totam numquam recusandae
+                quidem repellendus, ratione tempore necessitatibus nobis
+                distinctio ex porro sed eligendi delectus officia. Quisquam?
+              </p>
+              <p class="section__description--para">
+                Lorem ipsum dolor, sit amet consectetur adipisicing elit.
+                Assumenda dicta quisquam accusantium placeat harum blanditiis,
+                molestias sed, consequuntur dolor facilis eius, ad
+                exercitationem incidunt. Quam architecto quas maiores suscipit
+                in!
+              </p>
+            </div>
+          </div>
         </div>
       </section>
-
-
-
 
       <section id="contact">
         <h2>Contact</h2>
         <form action="">
           <label>Email</label>
-          <input type="text" placeholder="azim.dilmhamed@example.com" />
+          <input type="email" placeholder="azim.dilmhamed@example.com" />
           <label>Message</label>
-          <textarea name="text" id="jane@example.com"></textarea>
+          <textarea
+            name="text"
+            placeholder="Cool website, let's get connected"
+          ></textarea>
+          <button>Contact Us!</button>
         </form>
       </section>
     </main>
 
-
-
-
-
     <footer>
-      <img src="./assets/FES.svg" alt="" />
-      <ul>
-        <li><a href="#about">About</a></li>
-        <li><a href="#discord">Discord</a></li>
-        <li><a href="#contact">Contact</a></li>
-        <li><a href="#courses">Courses</a></li>
+      <img class="footer__logo" src="./assets/FES.svg" alt="" />
+      <ul class="footer__links">
+        <li><a class="footer__links" href="#about">About</a></li>
+        <li><a class="footer__links" href="#discord">Discord</a></li>
+        <li><a class="footer__links" href="#contact">Contact</a></li>
+        <li><a class="footer__links" href="#courses">Courses</a></li>
       </ul>
       <p>Copyright Frontend Simplified</p>
     </footer>
